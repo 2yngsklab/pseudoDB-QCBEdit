@@ -310,7 +310,7 @@ def align_fastq(sample_dict, fasta_path, output_dir_path, n_thread, gb_memory, u
 		if os.path.exists(metrics_txt_path):
 			os.remove(metrics_txt_path)
 
-		return use_bwa
+	return use_bwa
 
 def pseudo_db(species_name, sample_list, fasta_path, output_dir_path, n_thread, gb_memory):
 	"""
